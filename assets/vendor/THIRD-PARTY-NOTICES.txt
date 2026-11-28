@@ -1,0 +1,33 @@
+HILFE AI WORLD — Third-party notices
+===================================
+
+Google MoveNet SinglePose Lightning, TensorFlow.js v4
+---------------------------------------------------
+Published by Google under the Apache License, Version 2.0.
+https://www.kaggle.com/models/google/movenet/tfJs/singlepose-lightning/4
+https://www.kaggle.com/api/v1/models/list?search=movenet
+The model graph and both weight files are distributed unmodified. The files
+movenet-lightning-v4/group1-shard1of2.bin and group1-shard2of2.bin are required
+model-weight data referenced by model.json. Both are necessary for local pose
+detection; removing either file prevents camera play from loading the model.
+See licenses/TensorFlow.js.txt for the Apache 2.0 license text.
+
+TensorFlow.js 4.22.0
+--------------------
+Copyright 2024 Google LLC. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+The official browser ES module (dist/tf.fesm.min.js) is distributed unmodified
+as tf-4.22.0.mjs. The original package provides its source map with sources.
+Source and build tools: https://github.com/tensorflow/tfjs/tree/tfjs-v4.22.0
+Pinned package: https://www.npmjs.com/package/@tensorflow/tfjs/v/4.22.0
+See licenses/TensorFlow.js.txt for the Apache 2.0 license text.
+
+The package source map and upstream lockfile identify these embedded libraries:
+* Long 4.0.0 — Apache-2.0, see licenses/Long.txt.
+  https://www.npmjs.com/package/long/v/4.0.0
+* seedrandom 3.0.5 — MIT, Copyright 2019 David Bau, see licenses/seedrandom.txt.
+  https://www.npmjs.com/package/seedrandom/v/3.0.5
+
+The TensorFlow.js inference backends used here are WebGL and CPU. Long can
+optionally use an inline WebAssembly optimization for 64-bit integer math.
+See provenance.json for checksums of the original downloads and bundled files.

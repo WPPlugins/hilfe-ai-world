@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://registry.npmjs.org/@tensorflow/tfjs/-/tfjs-4.22.0.tgz",
+    "sha256": "56505c191e24116787477b3bb5bb1cc0cf1c2bdce8112b9c402a8a2d31cf2f00",
+    "files": {
+      "tf-4.22.0.mjs": "d04eb25983352ee850046cf8079a864f4fe0284fb0b3aa409a9f9c8ae668cdac"
+    }
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/google/movenet/tfJs/singlepose-lightning/4/download",
+    "sha256": "28b9a96dde847d2c5dd0d44ddd131d6dfd388b8a014a4535dc31b4059ce61765",
+    "files": {
+      "movenet-lightning-v4/group1-shard1of2.bin": "b42c3232bf13b0efc691d3f0693dd3fc74404f709b1deee0a271828af6dbbea2",
+      "movenet-lightning-v4/group1-shard2of2.bin": "8253ab965aa3122c08f331777ca395ce9ca19bb9e7cb278b99de1c46dbdeb6dc",
+      "movenet-lightning-v4/model.json": "c65a3447162efa0c42af29498a4b151f4415b36ff3ae6fae2b28a32e840dcbfb"
+    }
+  }
+]

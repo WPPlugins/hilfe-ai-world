@@ -1,0 +1,15 @@
+{
+  "apiVersion": 3,
+  "name": "hilfe-ai-world/game",
+  "version": "0.1.5.2",
+  "title": "REVO CATCH MINI",
+  "description": "Place the upper-body catch game or its TV display.",
+  "category": "widgets",
+  "icon": "games",
+  "textdomain": "hilfe-ai-world",
+  "attributes": {
+    "mode": { "type": "string", "enum": ["game", "tv"], "default": "game" }
+  },
+  "supports": { "html": false },
+  "editorScript": "file:./editor.js"
+}

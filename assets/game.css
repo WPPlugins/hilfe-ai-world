@@ -1,0 +1,228 @@
+.haw-game {
+  --haw-base: #110d32;
+  --haw-light: #6433bc;
+  background: #17122b;
+  color: #fff;
+  border: 1px solid #966cff55;
+  border-radius: 22px;
+  overflow: hidden;
+  padding: 16px;
+  font:
+    600 15px/1.5 system-ui,
+    sans-serif;
+  box-sizing: border-box;
+  max-width: 100%;
+  width: 100%;
+}
+.haw-game * {
+  box-sizing: border-box;
+}
+.haw-game [hidden] {
+  display: none !important;
+}
+.haw-game[data-theme='aurora'] {
+  --haw-base: #07253b;
+  --haw-light: #0b967d;
+}
+.haw-game[data-theme='sunset'] {
+  --haw-base: #321631;
+  --haw-light: #db4a5f;
+}
+.haw-game-head,
+.haw-game-actions,
+.haw-hud {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+.haw-game-head {
+  margin-bottom: 12px;
+}
+.haw-game-head span {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #d9bbff;
+}
+.haw-game-head h2 {
+  color: #fff;
+  font-size: clamp(18px, 4vw, 26px);
+  margin: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+}
+.haw-game button {
+  border: 1px solid #bd9bf566;
+  border-radius: 12px;
+  padding: 8px 14px;
+  min-height: 44px;
+  cursor: pointer;
+  background: #302755;
+  color: #fff;
+  font: inherit;
+  text-align: center;
+}
+.haw-game button[data-haw-camera],
+.haw-game button[data-haw-hit] {
+  background: linear-gradient(120deg, #49259e, var(--haw-accent));
+  text-shadow: 0 1px 4px #000;
+}
+.haw-game button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.haw-game button:focus-visible,
+.haw-game:focus-visible {
+  outline: 3px solid #9feeff;
+  outline-offset: 3px;
+}
+.haw-arena {
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 82%, var(--haw-light), transparent 66%),
+    var(--haw-base);
+}
+.haw-arena::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 16% 37%, #9efaff 0 1px, transparent 3px),
+    radial-gradient(circle at 85% 29%, #e7a6ff 0 2px, transparent 4px),
+    radial-gradient(circle at 25% 65%, #c478ff 0 1px, transparent 4px),
+    radial-gradient(circle at 75% 66%, #ffae77 0 2px, transparent 4px),
+    repeating-conic-gradient(
+      from 14deg at 50% 93%,
+      transparent 0deg 18deg,
+      #c686ff1c 20deg,
+      transparent 23deg
+    );
+  pointer-events: none;
+}
+.haw-arena img,
+.haw-arena video,
+.haw-arena canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  display: block;
+}
+.haw-arena img {
+  object-fit: cover;
+  opacity: 0.65;
+}
+.haw-arena video {
+  object-fit: contain;
+  transform: scaleX(-1);
+}
+.haw-arena canvas {
+  z-index: 2;
+  touch-action: manipulation;
+}
+.haw-hud {
+  position: absolute;
+  z-index: 3;
+  top: 9px;
+  left: 9px;
+  right: 9px;
+  pointer-events: none;
+  align-items: start;
+}
+.haw-hud span {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  background: #100e28dd;
+  border: 1px solid #eedaff38;
+  padding: 5px 9px;
+  border-radius: 9px;
+  color: #e3d3ff;
+}
+.haw-hud b {
+  display: block;
+  font-size: clamp(15px, 4vw, 23px);
+  color: #ffe394;
+  letter-spacing: 0;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.haw-game-intro {
+  position: absolute;
+  inset: 18% 6% 7%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-shadow: 0 2px 12px #0c0523;
+  color: #fff;
+  pointer-events: none;
+}
+.haw-game-intro strong {
+  font-size: clamp(17px, 3vw, 31px);
+  letter-spacing: 0.02em;
+}
+.haw-game-intro small {
+  font-size: clamp(10px, 2vw, 14px);
+  color: #e4d9ff;
+}
+.haw-fruits {
+  font-size: clamp(25px, 6vw, 70px);
+  filter: drop-shadow(0 0 14px #b566ff);
+  margin-bottom: 3px;
+}
+.haw-game-actions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.haw-game p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+.haw-game .haw-privacy {
+  font-size: 11px;
+  color: #c6badc;
+  margin: 10px 0 0;
+}
+.haw-game[data-tv='1'] {
+  max-width: none;
+}
+.haw-game[data-tv='1'] .haw-hud b {
+  font-size: clamp(20px, 5vw, 46px);
+}
+.haw-game:fullscreen {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  background: #100c22;
+}
+.haw-game:fullscreen .haw-arena {
+  flex: 1;
+  min-height: 140px;
+  aspect-ratio: auto;
+}
+.haw-game:fullscreen .haw-hud b {
+  font-size: clamp(20px, 5vw, 46px);
+}
+@media (max-width: 460px) {
+  .haw-game {
+    padding: 10px;
+  }
+  .haw-game-actions button {
+    flex: 1 1 130px;
+  }
+  .haw-game-intro {
+    inset: 24% 4% 4%;
+  }
+  .haw-arena {
+    aspect-ratio: 4/3;
+  }
+}
+.haw-fruits::before {
+  content: '✦ 🍓 🍋 ✦';
+}

@@ -1,0 +1,199 @@
+.haw-admin {
+  --ink: #181532;
+  --muted: #635b7e;
+  --line: #ddd2ff;
+  color: var(--ink);
+  max-width: 1450px;
+  margin-top: 18px;
+}
+.haw-admin * {
+  box-sizing: border-box;
+}
+.haw-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 20px 24px;
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 85% 5%, #6545bb, transparent 65%), #171032;
+  color: #fff;
+  box-shadow: 0 6px 22px #39286822;
+}
+.haw-brand h1 {
+  color: #fff;
+  font-size: clamp(23px, 3.5vw, 35px);
+  line-height: 1.15;
+  font-weight: 850;
+  padding: 0;
+  margin: 0;
+  letter-spacing: 0.015em;
+}
+.haw-brand h1 small {
+  font-size: 0.52em;
+  font-weight: 600;
+  color: #e3d2ff;
+}
+.haw-brand p {
+  margin: 4px 0 0;
+  color: #e1d4ff;
+}
+.haw-mark {
+  width: 49px;
+  height: 49px;
+  font-size: 37px;
+  display: grid;
+  place-items: center;
+  background: #ffffff18;
+  border-radius: 13px;
+  color: #eee0ff;
+}
+.haw-pill {
+  margin-left: auto;
+  border: 1px solid #c19aff9c;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-weight: 700;
+  background: #632fb6;
+  color: #fff;
+}
+.haw-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin: 13px 0;
+}
+.haw-nav a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #311e78;
+  font-weight: 800;
+  background: #fff;
+  border: 1px solid #d5c4fc;
+  border-radius: 12px;
+  padding: 13px 8px;
+  box-shadow: 0 4px 12px #43208b0b;
+}
+.haw-nav a:first-child {
+  color: #fff;
+  background: linear-gradient(120deg, #692be0, #5135af);
+}
+.haw-nav a:focus-visible {
+  outline: 3px solid #592fe1;
+}
+.haw-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 13px;
+}
+.haw-card {
+  padding: 18px;
+  background: linear-gradient(155deg, #fff, #f8f4ff);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  min-width: 0;
+  scroll-margin-top: 48px;
+  box-shadow: 0 4px 16px #291a6510;
+}
+.haw-card h2 {
+  margin: 3px 0 6px;
+  font-size: 22px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.haw-card > p:not(.haw-kicker) {
+  color: var(--muted);
+  margin: 4px 0 12px;
+}
+.haw-card p.haw-kicker {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  margin: 0;
+  color: #6435c9;
+}
+.haw-card code {
+  display: inline-block;
+  padding: 7px 10px;
+  border-radius: 8px;
+  color: #362170;
+  background: #ece3ff;
+  overflow-wrap: anywhere;
+}
+.haw-card .submit {
+  margin: 14px 0 0;
+  padding: 0;
+}
+.haw-card .button-primary {
+  background: #5b32bd;
+  border-color: #5b32bd;
+}
+.haw-boundary {
+  grid-column: 1/-1;
+}
+.haw-card form#haw-design-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px 13px;
+}
+.haw-card form#haw-design-form > label {
+  display: grid;
+  gap: 4px;
+  font-weight: 750;
+}
+.haw-card form#haw-design-form > label:first-of-type,
+.haw-media,
+.haw-toggles,
+.haw-card form#haw-design-form > .submit {
+  grid-column: 1/-1;
+}
+.haw-card input[type='text'],
+.haw-card select {
+  width: 100%;
+  min-height: 37px;
+  border-color: #a596bd;
+  max-width: none;
+}
+.haw-card input[type='color'] {
+  height: 35px;
+  width: 100%;
+  border: 1px solid #a596bd;
+  border-radius: 6px;
+  background: white;
+}
+.haw-toggles {
+  display: flex;
+  gap: 17px;
+}
+.haw-media .button {
+  margin: 2px 0;
+}
+.haw-feature .haw-game {
+  margin-top: 10px;
+}
+@media (max-width: 1050px) {
+  .haw-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .haw-pill {
+    margin-left: 0;
+  }
+}
+@media (max-width: 780px) {
+  .haw-grid {
+    grid-template-columns: 1fr;
+  }
+  .haw-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+  .haw-brand {
+    padding: 14px;
+  }
+  .haw-card {
+    padding: 13px;
+  }
+}
